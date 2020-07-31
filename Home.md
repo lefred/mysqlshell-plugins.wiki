@@ -13,7 +13,7 @@ The current extensions are:
 * [maintenance](https://github.com/lefred/mysqlshell-plugins/wiki/maintenance)     
 * proxysql
 * router          
-* schema
+* [schema](https://github.com/lefred/mysqlshell-plugins/wiki/schema)
 * support
 * security        
 * user
