@@ -6,7 +6,7 @@ The current extensions are:
 
 * [check](https://github.com/lefred/mysqlshell-plugins/wiki/check)
 * [collations](https://github.com/lefred/mysqlshell-plugins/wiki/collations)      
-* connect
+* [connect](https://github.com/lefred/mysqlshell-plugins/wiki/connect)
 * demo            
 * innodb          
 * innodb_cluster
