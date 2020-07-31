@@ -14,7 +14,7 @@ The current extensions are:
 * proxysql
 * router          
 * [schema](https://github.com/lefred/mysqlshell-plugins/wiki/schema)
-* support
+* [support](https://github.com/lefred/mysqlshell-plugins/wiki/support)
 * security        
 * user
 
