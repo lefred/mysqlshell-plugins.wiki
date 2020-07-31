@@ -4,7 +4,7 @@ This wiki will be used to document the different plugins in this repository.
 
 The current extensions are:
 
-* check
+* [check](https://github.com/lefred/mysqlshell-plugins/wiki/check)
 * collations      
 * connect
 * demo            
