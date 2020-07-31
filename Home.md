@@ -16,5 +16,4 @@ The current extensions are:
 * [schema](https://github.com/lefred/mysqlshell-plugins/wiki/schema)
 * [support](https://github.com/lefred/mysqlshell-plugins/wiki/support)
 * [security](https://github.com/lefred/mysqlshell-plugins/wiki/security)        
-* user
-
+* [user](https://github.com/lefred/mysqlshell-plugins/wiki/user)
