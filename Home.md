@@ -8,7 +8,7 @@ The current extensions are:
 * [collations](https://github.com/lefred/mysqlshell-plugins/wiki/collations)      
 * [connect](https://github.com/lefred/mysqlshell-plugins/wiki/connect)
 * [demo](https://github.com/lefred/mysqlshell-plugins/wiki/demo)            
-* innodb          
+* [innodb](https://github.com/lefred/mysqlshell-plugins/wiki/innodb)          
 * innodb_cluster
 * maintenance     
 * proxysql
