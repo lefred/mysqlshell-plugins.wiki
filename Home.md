@@ -1,0 +1,20 @@
+#Welcome to the mysqlshell-plugins wiki!
+
+This wiki will be used to document the different plugins in this repository.
+
+The current extensions are:
+
+* check
+* collations      
+* connect
+* demo            
+* innodb          
+* innodb_cluster
+* maintenance     
+* proxysql
+* router          
+* schema
+* support
+* security        
+* user
+
