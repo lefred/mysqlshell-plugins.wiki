@@ -1,4 +1,4 @@
-#Welcome to the mysqlshell-plugins wiki!
+# Welcome to the mysqlshell-plugins wiki!
 
 This wiki will be used to document the different plugins in this repository.
 
