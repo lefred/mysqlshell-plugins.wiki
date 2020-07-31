@@ -10,7 +10,7 @@ The current extensions are:
 * [demo](https://github.com/lefred/mysqlshell-plugins/wiki/demo)            
 * [innodb](https://github.com/lefred/mysqlshell-plugins/wiki/innodb)          
 * [innodb_cluster](https://github.com/lefred/mysqlshell-plugins/wiki/innodb_cluster)
-* maintenance     
+* [maintenance](https://github.com/lefred/mysqlshell-plugins/wiki/maintenance)     
 * proxysql
 * router          
 * schema
