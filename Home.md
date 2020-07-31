@@ -15,6 +15,6 @@ The current extensions are:
 * router          
 * [schema](https://github.com/lefred/mysqlshell-plugins/wiki/schema)
 * [support](https://github.com/lefred/mysqlshell-plugins/wiki/support)
-* security        
+* [security](https://github.com/lefred/mysqlshell-plugins/wiki/security)        
 * user
 
