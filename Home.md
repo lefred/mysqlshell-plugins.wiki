@@ -11,7 +11,7 @@ The current extensions are:
 * [innodb](https://github.com/lefred/mysqlshell-plugins/wiki/innodb)          
 * [innodb_cluster](https://github.com/lefred/mysqlshell-plugins/wiki/innodb_cluster)
 * [maintenance](https://github.com/lefred/mysqlshell-plugins/wiki/maintenance)     
-* proxysql
+* [proxysql](https://github.com/lefred/mysqlshell-plugins/wiki/proxysql)
 * [router](https://github.com/lefred/mysqlshell-plugins/wiki/router)          
 * [schema](https://github.com/lefred/mysqlshell-plugins/wiki/schema)
 * [support](https://github.com/lefred/mysqlshell-plugins/wiki/support)
