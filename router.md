@@ -15,12 +15,12 @@ DESCRIPTION
       MySQL Router Object.
 
 FUNCTIONS
-      create(ip, port, user[, password])
+      create(uri)
             Create the MySQL Router Object
 ```
 The router object uses MySQL Router's REST API to get the needed information.
 
-For more information check:
+For more information check the following post, the syntax is a bit different to create the `router` object:
 * https://lefred.be/content/mysqlrouter-8-0-17-and-the-rest-api/
 * https://lefred.be/content/mysql-router-8-0-17s-rest-api-mysql-shell-extensions/
 
@@ -31,16 +31,64 @@ For more information check:
 Create the MySQL Router Object
 
 ```
-ext.router.create(ip, port, user[, password])
+ JS  router=ext.router.create("fred@192.168.242.2:8080")
+Password: ****
+{
+    "api": "20190715", 
+    "connections": <Function:<lambda>>, 
+    "status": <Function:<lambda>>
+}
 ```
-
-* ip: String. ip
-* port: Integer. port
-* user: String. user
-* password: String. password
 
 
 # router object
 
 ## methods
 
+### connections
+
+Prints information about the connections on different routes such the source and the destination
+
+```
+ JS  router.connections()
++------------------------+------------------------+--------------+----------------------+----------------------+-----------------------------+
+| Route                  | Source                 | Destination  |          From Server |            To Server | Connection Started          |
++------------------------+------------------------+--------------+----------------------+----------------------+-----------------------------+
+| myCluster_ro           |                        |              |                      |                      |                             |
+| myCluster_rw           | 192.168.242.1:54578    | mysql1:3306  |                 3 kb |            812 bytes | 2020-08-01T09:46:13.013180Z |
+| myCluster_x_ro         |                        |              |                      |                      |                             |
+| myCluster_x_rw         |                        |              |                      |                      |                             |
++------------------------+------------------------+--------------+----------------------+----------------------+-----------------------------+
+```
+
+### status
+
+Prints status information related to MySQL Router.
+
+```
+ JS  router.status()
++-------------------------+
+| Cluster name: myCluster |
++-------------------------+
+     Refresh Succeeded: 164
+        Refresh Failed: 0
+ Last Refresh Hostname: mysql2:3306
+   +--------+
+   | routes |
+   +--------+
+    * myCluster_ro (alive) :
+	Total Connections: 0	Active Connections: 0	Blocked Hosts: 0
+	---> mysql2 : 3306
+	---> mysql3 : 3306
+    * myCluster_rw (alive) :
+	Total Connections: 1	Active Connections: 1	Blocked Hosts: 0
+	---> mysql1 : 3306
+    * myCluster_x_ro (alive) :
+	Total Connections: 0	Active Connections: 0	Blocked Hosts: 0
+	---> mysql2 : 33060
+	---> mysql3 : 33060
+    * myCluster_x_rw (alive) :
+	Total Connections: 0	Active Connections: 0	Blocked Hosts: 0
+	---> mysql1 : 33060
+```
+```
