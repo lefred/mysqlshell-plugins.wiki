@@ -28,7 +28,6 @@ Password: ****
 Connected to ProxySQL (2.0.13-107-g91737e08)
 {
     "configure": <Function:<lambda>>, 
-    "connections": <Function:<lambda>>, 
     "getUsers": <Function:<lambda>>, 
     "hostgroups": <Function:<lambda>>, 
     "hosts": <Function:<lambda>>, 
@@ -57,11 +56,23 @@ ERROR: you need to be connected to a InnoDB Cluster
  JS  proxysql.configure()
 There is already a monitor user
 ProxySQL is configured to use MySQL InnoDB Cluster which mysql1 is part
-```
-
-### connections      
+```   
 
 ### getUsers
+
+Prints users in ProxySQL.
+
+Note that users added manually with `setUser` have their password in clear-text:
+
+```
+ JS  proxysql.getUsers()
++----------+-------------------------------------------+-------------------+
+| username | password                                  | default_hostgroup |
++----------+-------------------------------------------+-------------------+
+| myapp2   | *2470C0C06DEE42FD1618BB99005ADCA2EC9D1E19 | 2                 |
+| myapp    | fred                                      | 3                 |
++----------+-------------------------------------------+-------------------+
+```
 
 ### hostgroups
 
@@ -116,6 +127,7 @@ mysql> select User,plugin from mysql.user where user like 'myapp%';
 +--------+-----------------------+
 2 rows in set (0.00 sec)
 ```
+No need to change the authentication plugin in MySQL, but the password cannot be automatically imported in ProxySQL.
 
 ### setUser
 
@@ -132,7 +144,41 @@ Password: ****
 
 ### setUserHostgroup
 
+Change the hostgroup for a user.
+
+```
+ JS  proxysql.setUserHostgroup(3,'myapp')
+User [myapp] changed from hostgroup [2] to [3]
+```
+
 ### status
+
+Prints a connection pool status for ProxySQL usage
+
+```
+ JS  proxysql.status()
+ProxySQL Connection Pool Status
+===============================
+
+Hostgroups:
+-----------
+1 : OFFLINE     2 : PRIMARY    3 : SECONDARY
++-------------+----+--------+------+----------+----------+--------+---------+-------------+---------+-----------+-----------+-------------+
+| HostGrpRole | HG | Host   | Port | ConnUsed | ConnFree | ConnOK | ConnERR | MaxConnUsed | Queries | BytesSent | BytesRecv | Latency(us) |
++-------------+----+--------+------+----------+----------+--------+---------+-------------+---------+-----------+-----------+-------------+
+| PRIMARY     | 2  | mysql1 | 3306 | 0        | 1        | 1      | 0       | 1           | 1       | 14        | 23        | 151         |
+| SECONDARY   | 3  | mysql2 | 3306 | 0        | 0        | 0      | 8       | 1           | 0       | 0         | 0         | 880         |
+| SECONDARY   | 3  | mysql3 | 3306 | 0        | 0        | 0      | 14      | 1           | 0       | 0         | 0         | 764         |
++-------------+----+--------+------+----------+----------+--------+---------+-------------+---------+-----------+-----------+-------------+
+Commands:
+---------
++---------+---------------+-----------+
+| Command | Total_Time_us | Total_cnt |
++---------+---------------+-----------+
+| SELECT  | 0             | 3         |
+| SHOW    | 361673        | 2         |
++---------+---------------+-----------+
+```
 
 ### version
 
