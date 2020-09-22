@@ -180,7 +180,7 @@ Prints all InnoDB tables not habing a Primary Key or a non NULL unique key
 | test         | sampletest   | InnoDB |          0 | 16.00 KiB  |
 +--------------+--------------+--------+------------+------------+
 ```
-### getInnoDBTablesWithNoPK
+### getLocks
 
 Prints all InnoDB tables not habing a Primary Key or a non NULL unique key
 
