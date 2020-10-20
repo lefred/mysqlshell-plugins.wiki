@@ -3,9 +3,6 @@
 NAME
       schema - Schema management and utilities.
 
-SYNTAX
-      ext.schema
-
 DESCRIPTION
       A collection of schema management tools and related utilities that work
       on schemas
@@ -17,14 +14,14 @@ DESCRIPTION
 Delete stored procedures.
 
 ```
-ext.schema.deleteProcedures([schema][, routine][, session])
+schema.deleteProcedures([schema][, routine][, session])
 ```
 * schema: String. The schema which to delete the stored procedures from.
 * routine: String. The routine/procedure to be deleted..
 * session: Object. The session to be used on the operation.
 
 ```
- JS  ext.schema.deleteProcedures('test')
+ JS  schema.deleteProcedures('test')
 Total dropped: 1
 ```
 
@@ -33,7 +30,7 @@ Total dropped: 1
 Lists the default values of each column in a table
 
 ```
-ext.schema.showDefaults(table[, schema][, session])
+schema.showDefaults(table[, schema][, session])
 ```
 
 * table: String. Table name to use.
@@ -41,7 +38,7 @@ ext.schema.showDefaults(table[, schema][, session])
 * session: Object. The session to be used on the operatio
 
 ```
- JS  ext.schema.showDefaults('default_test', 'test')
+ JS  schema.showDefaults('default_test', 'test')
 +--------------------------------+-----------------+----------------------------------------------------+---------------------------+
 | ColumnName                     | Type            | Default                                            | Example                   |
 +--------------------------------+-----------------+----------------------------------------------------+---------------------------+
