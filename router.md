@@ -8,9 +8,6 @@ This router module is different than other modules, it creates a `router` object
 NAME
       router - MySQL Router Object
 
-SYNTAX
-      ext.router
-
 DESCRIPTION
       MySQL Router Object.
 
@@ -31,7 +28,7 @@ For more information check the following post, the syntax is a bit different to 
 Create the MySQL Router Object
 
 ```
- JS  router=ext.router.create("fred@192.168.242.2:8080")
+ JS  router=router.create("fred@192.168.242.2:8080")
 Password: ****
 {
     "api": "20190715", 
