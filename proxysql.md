@@ -6,9 +6,6 @@ This ProxySQL module is different than other modules, it creates a `proxysql` ob
 NAME
       proxysql - ProxySQL Object
 
-SYNTAX
-      ext.proxysql
-
 DESCRIPTION
       ProxySQL Object.
 ```
@@ -23,7 +20,7 @@ For more information check:
 Create the ProxySQL Object
 
 ```
- JS  proxysql=ext.proxysql.create('radmin@mysql1:6032')
+ JS  proxysql=proxysql.create('radmin@mysql1:6032')
 Password: ****
 Connected to ProxySQL (2.0.13-107-g91737e08)
 {
