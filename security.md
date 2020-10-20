@@ -3,9 +3,6 @@
 NAME
       security - Security management and utilities.
 
-SYNTAX
-      ext.security
-
 DESCRIPTION
       A collection of security management tools and related utilities
 ```
@@ -17,7 +14,7 @@ DESCRIPTION
 Lists all specified authentication method and the amount of users using it.
 
 ```
-ext.security.showAuthMethods([user][, session])
+security.showAuthMethods([user][, session])
 ```
 
 * user: String. User to look for, it allows %%.
