@@ -3,9 +3,6 @@
 NAME
       legacy_connect - Connect to MySQL
 
-SYNTAX
-      legacy_connect
-
 DESCRIPTION
       Plugin to connect using the old my.cnf file
 ``` 
