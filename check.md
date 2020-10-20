@@ -4,9 +4,6 @@
 NAME
       check - Check management and utilities.
 
-SYNTAX
-      ext.check
-
 DESCRIPTION
       A collection of Check management tools and utilities
 ```
@@ -23,7 +20,7 @@ You can find more information on the `check` plugin on lefred.be:
 Prints a summary of the amount of DDL statements performed since server start
 
 ```
- JS  ext.check.getAmountDDL()
+ JS  check.getAmountDDL()
 +----------------------------+------------+------------+
 | event_name                 | count_star | sum_errors |
 +----------------------------+------------+------------+
@@ -39,7 +36,7 @@ Prints a summary of the amount of DDL statements performed since server start
 Prints the list of binary logs available on the server
 
 ```
- JS  ext.check.getBinlogs()
+ JS  check.getBinlogs()
 Binary log file(s) present:
 mysql1-bin.000001
 mysql1-bin.000002
@@ -50,7 +47,7 @@ mysql1-bin.000003
 Prints the IO statistics of binary logs files available on the server
 
 ```
- JS  ext.check.getBinlogsIO()
+ JS  check.getBinlogsIO()
 +-----------------------------+------------+------------+------------+-------------+---------------+------------+------------+-----------+
 | file                        | count_read | total_read | avg_read   | count_write | total_written | avg_write  | total      | write_pct |
 +-----------------------------+------------+------------+------------+-------------+---------------+------------+------------+-----------+
@@ -67,7 +64,7 @@ Prints the IO statistics of binary logs files available on the server
 Prints all foreign keys with cascading constraints
 
 ```
- JS  ext.check.getCascadingFK()
+ JS  check.getCascadingFK()
 +----------------------+---------------------+---------------------+-------------+-------------+
 | foreign key          | references          | constraint name     | UPDATE_RULE | DELETE_RULE |
 +----------------------+---------------------+---------------------+-------------+-------------+
@@ -85,7 +82,7 @@ Prints the queries performing full table scans
 
 The method can take 4 parameters:
 ```
-ext.check.getFullTableScanQuery([limit][, select][, schema][,session])
+check.getFullTableScanQuery([limit][, select][, schema][,session])
 ```
 * limit: Integer. The amount of query to return. Default is 1.
 * select: Bool. Returns queries only with SELECT.
@@ -93,7 +90,7 @@ ext.check.getFullTableScanQuery([limit][, select][, schema][,session])
 * session: Object. The session to be used on the operation
 
 ```
- JS  ext.check.getFullTableScanQuery()
+ JS  check.getFullTableScanQuery()
 *************************** 1. row ***************************
       schema_name: test
 sum_rows_examined: 21
@@ -159,7 +156,7 @@ EXPLAIN: -> Table scan on users  (cost=2.80 rows=18) (actual time=0.041..0.067 r
 Prints all InnoDB tables not habing a Primary Key or a non NULL unique key
 
 ```
- JS  ext.check.getInnoDBTablesWithNoPK()
+ JS  check.getInnoDBTablesWithNoPK()
 +--------------+--------------+--------+------------+------------+
 | TABLE_SCHEMA | TABLE_NAME   | ENGINE | TABLE_ROWS | SIZE       |
 +--------------+--------------+--------+------------+------------+
@@ -184,7 +181,7 @@ Prints all InnoDB tables not habing a Primary Key or a non NULL unique key
 
 Prints all InnoDB tables not habing a Primary Key or a non NULL unique key
 
-``` JS  ext.check.getLocks()
+``` JS  check.getLocks()
 +-----------------+--------------+----------------+-------------------+-------------------+-------------------------------------------------------------------+
 | mysql_thread_id | trx_duration | row_locks_held | row_locks_pending | tables_with_locks | current_statement                                                 |
 +-----------------+--------------+----------------+-------------------+-------------------+-------------------------------------------------------------------+
@@ -212,7 +209,7 @@ see https://lefred.be/content/mysql-lock-information-in-mysql-shell/
 Prints all tables not using InnoDB Storage Engine
 
 ```
- JS  ext.check.getNonInnoDBTables()
+ JS  check.getNonInnoDBTables()
 +--------------+------------+--------+------------+----------+
 | TABLE_SCHEMA | TABLE_NAME | ENGINE | TABLE_ROWS | SIZE     |
 +--------------+------------+--------+------------+----------+
@@ -224,14 +221,14 @@ Prints all tables not using InnoDB Storage Engine
 
 Prints the statements affecting the most rows
 ```
-ext.check.getQueryMostRowAffected([limit][, schema][, session])
+check.getQueryMostRowAffected([limit][, schema][, session])
 ```
 * limit: Integer. The amount of query to return. Default is 1.
 * schema: String. The name of the schema to look at.
 * session: Object. The session to be used on the operation.
 
 ```
- JS  ext.check.getQueryMostRowAffected()
+ JS  check.getQueryMostRowAffected()
 *************************** 1. row ***************************
                db: test
     rows_affected: 11
@@ -255,7 +252,7 @@ ext.check.getQueryTempDisk([limit][, schema][, session])
 Prints the statements updating mostly the same PK and therefore having to wait more (hotspot)
 
 ```
-ext.check.getQueryUpdatingSamePK([limit][, schema][, session])
+check.getQueryUpdatingSamePK([limit][, schema][, session])
 ```
 * limit: Integer. The amount of query to return. Default is 1.
 * schema: String. The name of the schema to look at.
@@ -266,13 +263,13 @@ ext.check.getQueryUpdatingSamePK([limit][, schema][, session])
 Prints the statements in one running transaction identified by thread ID
 
 ```
-ext.check.getRunningStatements([limit][, session])
+check.getRunningStatements([limit][, session])
 ```
 * limit: Integer. The amount of running thread to return. Default is 10.
 * session: Object. The session to be used on the operation.
 
 ```
- JS  ext.check.getRunningStatements()
+ JS  check.getRunningStatements()
 +-----------------+----------------+---------+--------------+-------------------------------------------------------------------+
 | mysql_thread_id | User           | Command | trx_duration | latest_statement                                                  |
 +-----------------+----------------+---------+--------------+-------------------------------------------------------------------+
@@ -291,7 +288,7 @@ rollback
 Prints the slowest queries. If the limit is one you can also see all the details about the query
 
 ```
-ext.check.getSlowerQuery([limit][, select][, schema][, session])
+check.getSlowerQuery([limit][, select][, schema][, session])
 ```
 * limit: Integer. The amount of query to return. Default is 1.
 * select: Bool. Returns queries only with SELECT.
@@ -299,7 +296,7 @@ ext.check.getSlowerQuery([limit][, select][, schema][, session])
 * session: Object. The session to be used on the operation.
 
 ```
- JS  ext.check.getSlowerQuery()
+ JS  check.getSlowerQuery()
 *************************** 1. row ***************************
       schema_name: test
           tot_lat: 28.13 s
@@ -354,19 +351,19 @@ EXPLAIN: {
 
 Prints the transaction with the most amount of statements
 ```
-ext.check.getTrxWithMostRowsAffected([limit][, schema][,session])
+check.getTrxWithMostRowsAffected([limit][, schema][,session])
 ```
 * limit: Integer. The amount of query to return. Default is 1.
 * schema: String. The name of the schema to look at.
 * session: Object. The session to be used on the operation.
 
 ```
- JS  ext.check.getTrxWithMostRowsAffected()
+ JS  check.getTrxWithMostRowsAffected()
 Some consumers (events_statements_history_long, events_transactions_history_long) are not enabled, do you want to enabled them now ? (y/N) y
 We just made some changes, let the system run for some time to fetch the workload
 
 
- JS  ext.check.getTrxWithMostRowsAffected()
+ JS  check.getTrxWithMostRowsAffected()
 +-----------+----------+-----------------+---------------+--------------------+
 | thread_id | event_id | statement_count | rows_affected | # write statements |
 +-----------+----------+-----------------+---------------+--------------------+
@@ -382,14 +379,14 @@ Do you want to list all statements in that transaction ? (y/N) y
 Prints the transaction with the most amount of statements
 
 ```
-ext.check.getTrxWithMostStatements([limit][, schema][, session])
+check.getTrxWithMostStatements([limit][, schema][, session])
 ```
 * limit: Integer. The amount of query to return. Default is 1.
 * schema: String. The name of the schema to look at.
 * session: Object. The session to be used on the operation.
 
 ```
- JS  ext.check.getTrxWithMostStatements()
+ JS  check.getTrxWithMostStatements()
 +-----------+----------+-----------------+---------------+--------------------+
 | thread_id | event_id | statement_count | rows_affected | # write statements |
 +-----------+----------+-----------------+---------------+--------------------+
@@ -408,18 +405,18 @@ Do you want to list all statements in that transaction ? (y/N) y
 
 Prints Transactions Size from a binlog
 ```
-ext.check.showTrxSize([binlog][, session])
+check.showTrxSize([binlog][, session])
 ```
 * binlog: String. The binlog file to extract transactions from.
 * session: Object. The session to be used on the operation
 
 ```
- JS  ext.check.showTrxSize()
+ JS  check.showTrxSize()
 Transactions in binary log binlog.000120:
 695 bytes
 1 kb
 259 bytes
- JS  ext.check.showTrxSize('binlog.000117')
+ JS  check.showTrxSize('binlog.000117')
 Transactions in binary log binlog.000117:
 325 bytes
 ```
@@ -428,14 +425,14 @@ Transactions in binary log binlog.000117:
 
 Prints Transactions Size from a binlog
 ```
-ext.check.showTrxSizeSort([limit][, binlog][, session])
+check.showTrxSizeSort([limit][, binlog][, session])
 ```
 * limit: Integer. The maximum transactions to show, default is 10
 * binlog: String. The binlog file to extract transactions from.
 * session: Object. The session to be used on the operation.
 
 ```
- JS  ext.check.showTrxSizeSort()
+ JS  check.showTrxSizeSort()
 Transactions in binary log binlog.000120 orderer by size (limit 10):
 1 kb
 695 bytes
