@@ -4,9 +4,6 @@
 NAME
       user - Junior DBA Wizard to manage users.
 
-SYNTAX
-      ext.user
-
 DESCRIPTION
       A collection of wizards to manage users for junior DBAs
 ```
@@ -17,13 +14,13 @@ DESCRIPTION
 Wizard to create a user
 
 ```
-ext.user.create([verbose][, session])
+user.create([verbose][, session])
 ```
 * verbose: Bool. Show the generated create statement.
 * session: Object. The session to be used on the operation
 
 ```
- JS  ext.user.create()
+ JS  user.create()
 Enter the new user's account: github
 Enter the password (leave is blank to generate one): 
 Does the user need to change his password ? (Y,n) 
@@ -37,7 +34,7 @@ Do you want to lock the account after 3 failed attempts ? (Y,n)
  JS  \sql drop user github;
 Query OK, 0 rows affected (0.0393 sec)
 
- JS  ext.user.create(true)
+ JS  user.create(true)
 Enter the new user's account: github
 Enter the password (leave is blank to generate one): 
 Does the user need to change his password ? (Y,n) 
