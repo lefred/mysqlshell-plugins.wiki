@@ -240,7 +240,7 @@ query_sample_text: update t1 set a=concat(a," fred")
 Prints the queries using temporary tables on disk
 
 ```
-ext.check.getQueryTempDisk([limit][, schema][, session])
+check.getQueryTempDisk([limit][, schema][, session])
 ```
 
 * limit: Integer. The amount of query to return. Default is 1.
