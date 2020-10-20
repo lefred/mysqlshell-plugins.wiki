@@ -1,10 +1,10 @@
-# connect
+# legacy_connect
 ```
 NAME
-      connect - Connect to MySQL
+      legacy_connect - Connect to MySQL
 
 SYNTAX
-      ext.connect
+      legacy_connect
 
 DESCRIPTION
       Plugin to connect using the old my.cnf file
@@ -17,7 +17,7 @@ DESCRIPTION
 Connect to MySQL using old .my.cnf file
 
 ```
-ext.connect.mycnf([mysqlx][, file])
+legacy_connect.mycnf([mysqlx][, file])
 ```
 
 * mysqlx: Bool. is the connection expected to use MySQL X Protocol ?
@@ -25,7 +25,7 @@ ext.connect.mycnf([mysqlx][, file])
 
 ```
  MySQL  2020-07-31 13:59:13  
- JS  ext.connect.mycnf()
+ JS  legacy_connect.mycnf()
 let's use info from /home/fred/.my.cnf to connect
  MySQL   localhost:3306   2020-07-31 13:59:16  
  JS 
