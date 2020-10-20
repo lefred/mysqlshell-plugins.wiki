@@ -4,9 +4,6 @@
 NAME
       support - Getting Information useful for requesting help.
 
-SYNTAX
-      ext.support
-
 DESCRIPTION
       A collection of methods useful when requesting help such as support or
       Community Slack and Forums
@@ -19,7 +16,7 @@ DESCRIPTION
 Fetch info from the system
 
 ```
-ext.support.fetchInfo([mysql][, os][, advices][, session])
+support.fetchInfo([mysql][, os][, advices][, session])
 ```
 
 * mysql: Bool. Fetch info from MySQL (enabled by default)
@@ -28,7 +25,7 @@ ext.support.fetchInfo([mysql][, os][, advices][, session])
 * session: Object. The session to be used on the operation.
 
 ```
- JS  ext.support.fetchInfo(true,true)
+ JS  support.fetchInfo(true,true)
 ======================================
 Report for imac - Sat 2020-08-01 00:11
 ======================================
