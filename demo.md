@@ -4,9 +4,6 @@
 NAME
       demo - A demo plugin that showcases the shell's plugin feature.
 
-SYNTAX
-      ext.demo
-
 DESCRIPTION
       A demo plugin that showcases the shell's plugin feature.
 ```
@@ -18,7 +15,7 @@ DESCRIPTION
 Prints 'Hello world!'
 
 ```
- JS  ext.demo.helloWorld()
+ JS  demo.helloWorld()
 Hello world!
 ```
 
@@ -27,10 +24,10 @@ Hello world!
 Get the answer from the Oracle 8 Black Ball
 
 ```
- JS  ext.demo.oracle8ball()
+ JS  demo.oracle8ball()
 Better not tell you now.
 
- JS  ext.demo.oracle8ball()
+ JS  demo.oracle8ball()
 Most likely.
 ```
 
@@ -39,7 +36,7 @@ Most likely.
 Lists all database schemas.
 
 ```
- JS  ext.demo.showSchemas()
+ JS  demo.showSchemas()
 +--------------------+
 | Database           |
 +--------------------+
