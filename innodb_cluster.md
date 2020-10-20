@@ -4,9 +4,6 @@
 NAME
       innodb_cluster - MySQL InnoDB Cluster management and utilities.
 
-SYNTAX
-      ext.innodb_cluster
-
 DESCRIPTION
       A collection of MySQL InnoDB Cluster management tools and utilities
 ```
@@ -18,14 +15,14 @@ DESCRIPTION
 Prints replication information speed information
 
 ```
-ext.innodb_cluster.showGroupReplicationSpeed([limit][, session])
+innodb_cluster.showGroupReplicationSpeed([limit][, session])
 ```
 
 * limit: Integer. For how many seconds the output show be displayed, refreshed every second and default is 10
 * session: Object. The session to be used on the operation. This must be a session to a InnoB Cluster member
 
 ```
- JS  ext.innodb_cluster.showGroupReplicationSpeed()
+ JS  innodb_cluster.showGroupReplicationSpeed()
 ======================================================================================================
 MySQL InnoDB Cluster : Group Replication Information
 ======================================================================================================
