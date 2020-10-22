@@ -347,6 +347,32 @@ EXPLAIN: {
 }
 ```
 
+### getTrxRate
+
+Prints amount ox transactions committed in a certain interval.
+```
+check.getTrxRate([interval][, limit][, session])
+```
+* interval: Integer. The optional interval between outputs in seconds (default: 1).
+* limit: Integer. How many times this should be printed. 0 means infinite loop (default: 10).
+* session: Object. The optional session object used to query the database. If omitted the MySQL Shell's current session will be used.
+
+```
+ JS  check.getTrxRate()
+Amount of transactions committed every 1 seconds:
+=================================================
+trx/1sec: 0
+trx/1sec: 2
+trx/1sec: 4
+trx/1sec: 4
+trx/1sec: 3
+trx/1sec: 2
+trx/1sec: 0
+trx/1sec: 0
+trx/1sec: 0
+trx/1sec: 0
+```
+
 ### getTrxWithMostRowsAffected
 
 Prints the transaction with the most amount of statements
