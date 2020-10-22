@@ -55,14 +55,14 @@ Total: 5
 Show Invalide Dates
 
 ```
-ext.schema.showInvalidDates([table][, schema][, session])
+schema.showInvalidDates([table][, schema][, session])
 ```
 
 * table: String. The table to check
 * schema: String. The schema to check.
 * session: Object. The session to be used on the operation.
 
-``` JS  ext.schema.showInvalidDates()
+``` JS  schema.showInvalidDates()
 +--------------------------------+-----------------+------------+-----------------+
 | Schema and Table               | Column          | Type       | # Invalid       |
 +--------------------------------+-----------------+------------+-----------------+
@@ -86,14 +86,14 @@ ext.schema.showInvalidDates([table][, schema][, session])
 Lists all stored procedures.
 
 ```
-ext.schema.showProcedures([schema][, session])
+schema.showProcedures([schema][, session])
 ```
 
 * schema: String. The schema which to list the stored procedures from.
 * session: Object. The session to be used on the operation.
 
 ```
- JS  ext.schema.showProcedures('test')
+ JS  schema.showProcedures('test')
 +--------------+
 | ROUTINE_NAME |
 +--------------+
