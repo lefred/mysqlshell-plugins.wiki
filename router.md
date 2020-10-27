@@ -14,7 +14,7 @@ FUNCTIONS
       create(uri)
             Create the MySQL Router Object
 
-      createRestUser([session])
+      createRestUser([dedicated][, session])
             Create the MySQL Router REST API user in MySQL MetaData.
 
 ```
@@ -47,6 +47,14 @@ Create the MySQL Router REST API user in MySQL MetaData.
  JS  router.createRestUser()
 You can now use 'clusteradmin' to authenticate to MySQL Router's REST API.
 Use myrouter=router.create() to create an object to monitor.
+
+SYNTAX
+      router.createRestUser([dedicated][, session])
+
+WHERE
+      dedicated: Bool. create a dedicated user (only for advanced users)
+      session: Object. The optional session object used to query the database.
+               If omitted the MySQL Shell's current session will be used.
 ```
 
 # router object
