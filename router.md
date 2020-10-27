@@ -1,6 +1,5 @@
 # router
 
-# This plugin is not working for the moment
 
 This router module is different than other modules, it creates a `router` object that has itself some extra methods.
 
