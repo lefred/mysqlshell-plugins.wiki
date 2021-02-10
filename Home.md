@@ -5,7 +5,8 @@ This wiki will be used to document the different plugins in this repository.
 The current extensions are:
 
 * [check](https://github.com/lefred/mysqlshell-plugins/wiki/check)
-* [collations](https://github.com/lefred/mysqlshell-plugins/wiki/collations)      
+* [collations](https://github.com/lefred/mysqlshell-plugins/wiki/collations)
+* [config](https://github.com/lefred/mysqlshell-plugins/wiki/config) 
 * [connect](https://github.com/lefred/mysqlshell-plugins/wiki/connect)
 * [demo](https://github.com/lefred/mysqlshell-plugins/wiki/demo)            
 * [innodb](https://github.com/lefred/mysqlshell-plugins/wiki/innodb)          
