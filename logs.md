@@ -95,3 +95,22 @@ ERROR_CODE: MY-010931
 ```
 
 Try the 'flat' format ;-)
+
+### tailErrorLog 
+
+Tail the Errog Log lines.
+
+```
+logs.tailErrorLog([limit][, type][, subsystem][, refresh][, session])
+```
+
+* limit: Integer. The amount of lines to display when starting the tail. 0
+             means no limit. Default: 10.
+* type: String. The type of error entries. Valid values are 'all',
+            'system', 'error', 'warning' and 'note'. Default is 'all'.
+* subsystem: String. Filter the entries to only get this specific
+                 subsystem. Default is 'all'.
+* refresh: Integer. amount of seconds to refresh the tail output. Default
+               is 1.
+* session: Object. The optional session object used to query the database.
+               If omitted the MySQL Shell's current session will be used.
