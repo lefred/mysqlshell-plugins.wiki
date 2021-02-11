@@ -28,6 +28,7 @@ innodb_cluster.showClusterErrorLog([limit][, type][, subsystem][, session])
 
 MySQL Shell will connect to all instances and show in different colors the error log of each members.
 
+![](https://user-images.githubusercontent.com/609675/107644942-64ec1180-6c78-11eb-8f02-816452ca5e96.png)
 
 ### showGroupReplicationSpeed
 
