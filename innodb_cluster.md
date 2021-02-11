@@ -10,6 +10,25 @@ DESCRIPTION
 
 ## methods
 
+### showClusterErrorLog
+
+Display the Errog Log lines for all members of a cluster.
+
+```
+innodb_cluster.showClusterErrorLog([limit][, type][, subsystem][, session])
+```
+* limit: Integer. The amount of lines to display. 0 means no limit.
+             Default: 10.
+* type: String. The type of error entries. Valid values are 'all',
+            'system', 'error', 'warning' and 'note'. Default is 'all'.
+* subsystem: String. Filter the entries to only get this specific
+                 subsystem. Default is 'all'.
+* session: Object. The optional session object used to query the database.
+               If omitted the MySQL Shell's current session will be used.
+
+MySQL Shell will connect to all instances and show in different colors the error log of each members.
+
+
 ### showGroupReplicationSpeed
 
 Prints replication information speed information
