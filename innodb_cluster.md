@@ -80,3 +80,22 @@ mysql3:3306	136       134       3.422385	0.000374	0.000013	3.418002	0
 mysql2:3306	138       137       0.013612	0.001808	0.000011	0.011456	0
 mysql3:3306	138       137       0.005582	0.000576	0.000012	0.003158	0
 ```
+### tailClusterErrorLog
+
+Display the Errog Log lines for all members of a cluster.
+
+```
+ innodb_cluster.tailClusterErrorLog([limit][, type][, subsystem][,
+      refresh][, session])
+```
+
+* limit: Integer. The amount of lines to display when starting the tail. 0
+             means no limit. Default: 10.
+* type: String. The type of error entries. Valid values are 'all',
+            'system', 'error', 'warning' and 'note'. Default is 'all'.
+* subsystem: String. Filter the entries to only get this specific
+                 subsystem. Default is 'all'.
+* refresh: Integer. amount of seconds to refresh the tail output. Default
+               is 1.
+* session: Object. The optional session object used to query the database.
+               If omitted the MySQL Shell's current session will be used.
