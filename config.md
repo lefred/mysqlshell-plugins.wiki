@@ -5,7 +5,7 @@ NAME
       config - MySQL configuration utility.
 
 DESCRIPTION
-      A collection of tools to perform get information on your MySQL Database
+      A collection of tools to get information on your MySQL Database
       Server's configuration variables.
 ```
 
