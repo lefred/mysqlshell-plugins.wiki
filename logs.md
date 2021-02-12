@@ -11,6 +11,49 @@ DESCRIPTION
 
 ## Methods:
 
+### getErrorLogByTime
+
+```
+logs.getErrorLogByTime([start][, limit][, type][, subsystem][,
+      format][, session])
+```
+
+Get Errog Log from a specific time
+
+* start: String. Start time from when you retrieve errors
+* limit: Integer. The amount of lines to display. 0 means no limit.
+             Default: 0.
+* type: String. The type of error entries. Valid values are 'all',
+            'system', 'error', 'warning' and 'note'. Default is 'all'.
+* subsystem: String. Filter the entries to only get this specific
+                 subsystem. Default is 'all'.
+* format: String. One of table, tabbed, vertical, json, ndjson, json/raw,
+              json/array, json/pretty or flat. Flat is like an error log with
+              colors. Default is table.
+* session: Object. The optional session object used to query the database.
+               If omitted the MySQL Shell's current session will be used.
+
+```
+ JS  logs.getErrorLogByTime("3 years ago", 10)
+GETTING LOGS FROM 2018-02-12 00:00:00:
+Warning: the first log entry available is from 2019-02-07 11:07:13.122633
++----------------------------+-----------+---------+------------+-----------+--------------------------------------------------------------------------------------------------------------------------------------------+
+| LOGGED                     | THREAD_ID | PRIO    | ERROR_CODE | SUBSYSTEM | DATA                                                                                                                                       |
++----------------------------+-----------+---------+------------+-----------+--------------------------------------------------------------------------------------------------------------------------------------------+
+| 2019-02-07 11:07:13.122633 |         0 | System  | MY-013169  | Server    | /usr/sbin/mysqld (mysqld 8.0.15) initializing of server in progress as process 30772                                                       |
+| 2019-02-07 11:07:28.313296 |         5 | Warning | MY-010453  | Server    | root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.                         |
+| 2019-02-07 11:07:35.575291 |         0 | System  | MY-013170  | Server    | /usr/sbin/mysqld (mysqld 8.0.15) initializing of server has completed                                                                      |
+| 2019-02-07 11:08:22.40286  |         0 | System  | MY-010116  | Server    | /usr/sbin/mysqld (mysqld 8.0.15) starting as process 30863                                                                                 |
+| 2019-02-07 11:08:24.190491 |         0 | Warning | MY-010068  | Server    | CA certificate ca.pem is self signed.                                                                                                      |
+| 2019-02-07 11:08:24.221343 |         0 | System  | MY-010931  | Server    | /usr/sbin/mysqld: ready for connections. Version: '8.0.15'  socket: '/var/lib/mysql/mysql.sock'  port: 3306  MySQL Community Server - GPL. |
+| 2019-02-07 11:08:24.441413 |         0 | System  | MY-011323  | Server    | X Plugin ready for connections. Socket: '/var/run/mysqld/mysqlx.sock' bind-address: '::' port: 33060                                       |
+| 2019-02-09 23:58:15.92052  |         0 | System  | MY-010910  | Server    | /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.15)  MySQL Community Server - GPL.                                                         |
+| 2019-02-14 11:49:39.44305  |         0 | System  | MY-010116  | Server    | /usr/sbin/mysqld (mysqld 8.0.15) starting as process 1931                                                                                  |
+| 2019-02-14 11:49:47.668764 |         0 | Warning | MY-010068  | Server    | CA certificate ca.pem is self signed.                                                                                                      |
++----------------------------+-----------+---------+------------+-----------+--------------------------------------------------------------------------------------------------------------------------------------------+
+```
+
+
 ### getErrorLogConfig
 
 ```
