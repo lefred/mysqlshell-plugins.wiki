@@ -153,7 +153,7 @@ EXPLAIN: -> Table scan on users  (cost=2.80 rows=18) (actual time=0.041..0.067 r
 ```
 ### getInnoDBTablesWithNoPK
 
-Prints all InnoDB tables not habing a Primary Key or a non NULL unique key
+Prints all InnoDB tables not having a Primary Key or a non NULL unique key
 
 ```
  JS  check.getInnoDBTablesWithNoPK()
@@ -179,7 +179,7 @@ Prints all InnoDB tables not habing a Primary Key or a non NULL unique key
 ```
 ### getLocks
 
-Prints all InnoDB tables not habing a Primary Key or a non NULL unique key
+Print the lock information for a thread
 
 ``` JS  check.getLocks()
 +-----------------+--------------+----------------+-------------------+-------------------+-------------------------------------------------------------------+
