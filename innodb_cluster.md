@@ -99,3 +99,5 @@ Display the Errog Log lines for all members of a cluster.
                is 1.
 * session: Object. The optional session object used to query the database.
                If omitted the MySQL Shell's current session will be used.
+
+![](https://user-images.githubusercontent.com/609675/109809776-fe2f9780-7c28-11eb-9c35-92d024626009.png)
