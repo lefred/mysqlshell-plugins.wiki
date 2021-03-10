@@ -71,6 +71,20 @@ Do you want to change it ? (y/N) y
 | imdb         | fillme     | id          | tinyint   | tinyint     |           0 |       127 |            127 | 100%                 |
 +--------------+------------+-------------+-----------+-------------+-------------+-----------+----------------+----------------------+
 ```
+### getCheckpointAge
+
+Returns the InnoDB Checkpoint Age
+
+```
+innodb.getCheckpointAge([session])
+```
+* session: Object. The session to be used on the operation.
+
+```
+ JS  innodb.getCheckpointAge()
+InnoDB is using 2 files of 48.00 MiB
+InnoDB Checkpoint Age:    56.44 MiB / 96.00 MiB (62.61%)
+```
 
 ### getFragmentedTables
 
