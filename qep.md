@@ -1,10 +1,10 @@
-#qep
+# qep
 
 Query Execution Plan utilities.
 
 A collection of tools and utilities to perform checks on your MySQL Query Execution Plan
 
-##get
+## get
 
 This function prints the QEP for a query in different format:
 - traditional
