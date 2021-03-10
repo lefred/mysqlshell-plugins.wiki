@@ -181,26 +181,7 @@ Prints all InnoDB tables not having a Primary Key or a non NULL unique key
 
 Print the lock information for a thread
 
-``` JS  check.getLocks()
-+-----------------+--------------+----------------+-------------------+-------------------+-------------------------------------------------------------------+
-| mysql_thread_id | trx_duration | row_locks_held | row_locks_pending | tables_with_locks | current_statement                                                 |
-+-----------------+--------------+----------------+-------------------+-------------------+-------------------------------------------------------------------+
-|              12 | 1.15 min     |              2 |                 0 | test.t1           | update t1 set a='test11' where id=11                              |
-|              13 | 40.42 s      |              1 |                 0 | test.t1           | update t1 set b='fred' where id=11                                |
-|              11 | 285.95 us    |              0 |                 0 | NULL              | SELECT thr.processlist_id AS m ... IT DESC               LIMIT 10 |
-|               7 | 32.71 us     |              0 |                 0 | NULL              | NULL                                                              |
-+-----------------+--------------+----------------+-------------------+-------------------+-------------------------------------------------------------------+
-For which thread_id do you want to see locks ? (12) 13
-Metadata Locks:
----------------
-GRANTED SHARED_READ on test.t1
-GRANTED SHARED_WRITE on test.t1
-
-Data Locks:
------------
-GRANTED TABLE (IX) LOCK on test.t1 (None)
-WAITING RECORD (X,REC_NOT_GAP) LOCK on test.t1 (PRIMARY)
-```
+![Selection_999(1191)](https://user-images.githubusercontent.com/609675/110634826-b1107000-81aa-11eb-9313-fe329ddcf126.png)
 
 see https://lefred.be/content/mysql-lock-information-in-mysql-shell/
 
