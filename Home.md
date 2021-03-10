@@ -15,6 +15,7 @@ The current extensions are:
 * [maintenance](https://github.com/lefred/mysqlshell-plugins/wiki/maintenance)    
 * [profiling](https://github.com/lefred/mysqlshell-plugins/wiki/profiling)  
 * [proxysql](https://github.com/lefred/mysqlshell-plugins/wiki/proxysql)
+* [qep](https://github.com/lefred/mysqlshell-plugins/wiki/qep)
 * [router](https://github.com/lefred/mysqlshell-plugins/wiki/router)          
 * [schema](https://github.com/lefred/mysqlshell-plugins/wiki/schema)
 * [support](https://github.com/lefred/mysqlshell-plugins/wiki/support)
