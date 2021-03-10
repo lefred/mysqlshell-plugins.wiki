@@ -464,4 +464,34 @@ Transactions in binary log binlog.000120 orderer by size (limit 10):
 695 bytes
 259 bytes
 ```
+
+### workload
+
+Prints the workload ratio between reads and writes.
+``` 
+check.workload([session])
+```
+* session: Object. The optional session object used to query the database. If omitted the MySQL Shell's current session will be used.
+```
+ JS  check.workload()
+MySQL Workload of the server: 95.83% reads and 4.17% writes
+```
+
+### workloadInfo
+
+Prints the workload ratio between reads and writes with some information per schema and tables.
+```
+check.workloadInfo([schema][, table][, session])
+```
+* schema: String. The name of the schema to check (default: None). If none is specified, all schemas are listed.
+* table: String. The name of a specific table present in the schema defined (default: None). If none is specified, only the schema is listed. You can use '*' to show them all.
+* session: Object. The optional session object used to query the database. If omitted the MySQL Shell's current session will be used
+
+```
+MySQL Workload of the server: 95.83% reads and 4.17% writes
++---------------+--------+--------+----------------------+-----------------------+
+| object_schema | reads  | writes | ratio to total reads | ratio to total writes |
++---------------+--------+--------+----------------------+-----------------------+
+| test          | 95.83% | 4.17%  | 100.00%              | 100.00%               |
++---------------+--------+--------+----------------------+-----------------------+
 ```
