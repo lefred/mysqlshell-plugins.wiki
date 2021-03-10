@@ -85,10 +85,11 @@ mysql3:3306	138       137       0.005582	0.000576	0.000012	0.003158	0
 Display the Errog Log lines for all members of a cluster.
 
 ```
- innodb_cluster.tailClusterErrorLog([limit][, type][, subsystem][,
+ innodb_cluster.tailClusterErrorLog([warp][,limit][, type][, subsystem][,
       refresh][, session])
 ```
 
+* wrap: Bool. Wrap lines and display them with indent.
 * limit: Integer. The amount of lines to display when starting the tail. 0
              means no limit. Default: 10.
 * type: String. The type of error entries. Valid values are 'all',
