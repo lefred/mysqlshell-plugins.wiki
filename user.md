@@ -16,7 +16,10 @@ Copy a user to another server
 ```
 user.copy([dryrun][, session])
 ```
-* dryrun: Bool. Don't run the statements but only shows them.
+* dryrun: Bool. Don't run the statements but only shows them. Default is False.
+* ocimds: Bool. Use OCI MDS compatibility mode. Default is False.
+* force: Bool. Reply "yes" to all questions when the plan is to copy
+             multiple users. Default is False.
 *  session: Object. The optional session object used to query the database.
                If omitted the MySQL Shell's current session will be used.
 ```
