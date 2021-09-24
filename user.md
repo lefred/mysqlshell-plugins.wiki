@@ -9,6 +9,33 @@ DESCRIPTION
 ```
 ## methods
 
+### clone
+
+Clone a user to the same server
+
+```
+user.clone([userfrom][, userto][, dryrun][, ocimds][, force][, session])
+```
+* userfrom: String - User to clone from as 'user@host'.
+* userto: String - User to clone to as 'user@host'.
+* dryrun: Bool - Don't run the statements but only shows them.
+* ocimds: Bool - Use OCI MDS compatibility mode. Default is False.
+* force: Bool - Reply "yes" to all questions when the plan is to copy non interactively. Default is False.
+* session: Object - The optional session object used to query the database.
+               If omitted the MySQL Shell's current session will be used.
+
+```
+ JS  user.clone()
+Enter the user to search (you can use wildcards '%', leave blank for all): fred
+Enter the destination user: fred3@localhost
+Info: locked users and users having expired password are not listed.
+1 user found!
+Do you want to clone [`fred`@`%`] ? (y/N) y
+Clone USER `fred`@`%` to  fred3@localhost 
+Copying GRANTS....
+User(s) copied successfully!
+```
+
 ### copy
 
 Copy a user to another server
