@@ -137,5 +137,3 @@ GRANT USAGE ON *.* TO `books`@`%`;
 GRANT ALL PRIVILEGES ON `library`.* TO `books`@`%`;
 ...
 ```
-```
-
