@@ -11,6 +11,7 @@ The current extensions are:
 * [demo](https://github.com/lefred/mysqlshell-plugins/wiki/demo)            
 * [innodb](https://github.com/lefred/mysqlshell-plugins/wiki/innodb)          
 * [innodb_cluster](https://github.com/lefred/mysqlshell-plugins/wiki/innodb_cluster)
+* [locks](https://github.com/lefred/mysqlshell-plugins/wiki/locks)
 * [logs](https://github.com/lefred/mysqlshell-plugins/wiki/logs)
 * [maintenance](https://github.com/lefred/mysqlshell-plugins/wiki/maintenance)    
 * [profiling](https://github.com/lefred/mysqlshell-plugins/wiki/profiling)  
