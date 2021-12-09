@@ -1,7 +1,7 @@
-# schema
+# schema_utils
 ```
 NAME
-      schema - Schema management and utilities.
+      schema_utils - Schema management and utilities.
 
 DESCRIPTION
       A collection of schema management tools and related utilities that work
@@ -9,19 +9,50 @@ DESCRIPTION
 ```
 ## methods
 
+### createFromCsv
+
+Generates SQL CREATE TABLE statement from CSV file.
+
+```
+schema_utils.createFromCsv([filename][, delimiter][,
+      column_name][, first_as_pk][, pk_auto_inc])
+```
+
+*filename: String - The CSV file path.
+* delimiter: String - The field delimiter.
+* column_name: Bool - Use the first row as column name. Default is True.
+* first_as_pk: Bool - Use the first column as Primary Key. Default is True.
+* pk_auto_inc: Bool - The PK will be defined as int unsigned
+                      auto_increment. If the first_as_pk is false, a new column
+                      will be added but invisible. Default is False.
+```
+ JS  schema_utils.createFromCsv('address.csv', ',', true, true, true)
+CREATE TABLE address (
+   `address_id` int unsigned auto_increment primary key,
+   `address` varchar(38),
+   `address2` varchar(0),
+   `district` varchar(20),
+   `city_id` smallint unsigned,
+   `postal_code` varchar(5),
+   `phone` varchar(12),
+   `last_update` datetime
+);
+
+```
+
 ### deleteProcedures
 
 Delete stored procedures.
 
 ```
-schema.deleteProcedures([schema][, routine][, session])
+schema_utils.deleteProcedures([schema][, routine][, session])
 ```
 * schema: String. The schema which to delete the stored procedures from.
 * routine: String. The routine/procedure to be deleted..
 * session: Object. The session to be used on the operation.
 
 ```
- JS  schema.deleteProcedures('test')
+ JS  schema_utils.deleteProcedures('test')
 Total dropped: 1
 ```
 
@@ -30,7 +61,7 @@ Total dropped: 1
 Lists the default values of each column in a table
 
 ```
-schema.showDefaults(table[, schema][, session])
+schema_utils.showDefaults(table[, schema][, session])
 ```
 
 * table: String. Table name to use.
@@ -38,7 +69,7 @@ schema.showDefaults(table[, schema][, session])
 * session: Object. The session to be used on the operatio
 
 ```
- JS  schema.showDefaults('default_test', 'test')
+ JS  schema_utils.showDefaults('default_test', 'test')
 +--------------------------------+-----------------+----------------------------------------------------+---------------------------+
 | ColumnName                     | Type            | Default                                            | Example                   |
 +--------------------------------+-----------------+----------------------------------------------------+---------------------------+
@@ -55,14 +86,14 @@ Total: 5
 Show Invalide Dates
 
 ```
-schema.showInvalidDates([table][, schema][, session])
+schema_utils.showInvalidDates([table][, schema][, session])
 ```
 
 * table: String. The table to check
 * schema: String. The schema to check.
 * session: Object. The session to be used on the operation.
 
-``` JS  schema.showInvalidDates()
+``` JS  schema_utils.showInvalidDates()
 +--------------------------------+-----------------+------------+-----------------+
 | Schema and Table               | Column          | Type       | # Invalid       |
 +--------------------------------+-----------------+------------+-----------------+
@@ -86,14 +117,14 @@ schema.showInvalidDates([table][, schema][, session])
 Lists all stored procedures.
 
 ```
-schema.showProcedures([schema][, session])
+schema_utils.showProcedures([schema][, session])
 ```
 
 * schema: String. The schema which to list the stored procedures from.
 * session: Object. The session to be used on the operation.
 
 ```
- JS  schema.showProcedures('test')
+ JS  schema_utils.showProcedures('test')
 +--------------+
 | ROUTINE_NAME |
 +--------------+
