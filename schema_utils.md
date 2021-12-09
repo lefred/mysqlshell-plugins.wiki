@@ -37,7 +37,6 @@ CREATE TABLE address (
    `phone` varchar(12),
    `last_update` datetime
 );
-
 ```
 
 ### deleteProcedures
