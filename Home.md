@@ -9,7 +9,7 @@ The current extensions are:
 * [config](https://github.com/lefred/mysqlshell-plugins/wiki/config) 
 * [connect](https://github.com/lefred/mysqlshell-plugins/wiki/connect)
 * [demo](https://github.com/lefred/mysqlshell-plugins/wiki/demo) 
-* [heatwave_utils]           
+* [heatwave_utils] (https://github.com/lefred/mysqlshell-plugins/wiki/heatwave_utils)           
 * [innodb](https://github.com/lefred/mysqlshell-plugins/wiki/innodb)          
 * [innodb_cluster](https://github.com/lefred/mysqlshell-plugins/wiki/innodb_cluster)
 * [locks](https://github.com/lefred/mysqlshell-plugins/wiki/locks)
