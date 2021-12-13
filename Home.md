@@ -8,7 +8,8 @@ The current extensions are:
 * [collations](https://github.com/lefred/mysqlshell-plugins/wiki/collations)
 * [config](https://github.com/lefred/mysqlshell-plugins/wiki/config) 
 * [connect](https://github.com/lefred/mysqlshell-plugins/wiki/connect)
-* [demo](https://github.com/lefred/mysqlshell-plugins/wiki/demo)            
+* [demo](https://github.com/lefred/mysqlshell-plugins/wiki/demo) 
+* [heatwave_utils]           
 * [innodb](https://github.com/lefred/mysqlshell-plugins/wiki/innodb)          
 * [innodb_cluster](https://github.com/lefred/mysqlshell-plugins/wiki/innodb_cluster)
 * [locks](https://github.com/lefred/mysqlshell-plugins/wiki/locks)
@@ -19,7 +20,7 @@ The current extensions are:
 * [qep](https://github.com/lefred/mysqlshell-plugins/wiki/qep)
 * [replication](https://github.com/lefred/mysqlshell-plugins/wiki/replication)  
 * [router](https://github.com/lefred/mysqlshell-plugins/wiki/router)          
-* [schema](https://github.com/lefred/mysqlshell-plugins/wiki/schema)
+* [schema_utils](https://github.com/lefred/mysqlshell-plugins/wiki/schema)
 * [support](https://github.com/lefred/mysqlshell-plugins/wiki/support)
 * [security](https://github.com/lefred/mysqlshell-plugins/wiki/security)        
 * [user](https://github.com/lefred/mysqlshell-plugins/wiki/user)
