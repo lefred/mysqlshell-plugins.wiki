@@ -157,3 +157,59 @@ logs.tailErrorLog([limit][, type][, subsystem][, refresh][, session])
                is 1.
 * session: Object. The optional session object used to query the database.
                If omitted the MySQL Shell's current session will be used.
+
+### setupForSlowQueryLog
+
+Enables instruments for fetching the required info to generate a
+slow query log file from Performance_Schema tables.
+
+```
+logs.setupForSlowQueryLog([enable][, session])            
+```
+* enable: Bool - Enable the events history long instrumentation. (default:
+              True).
+* session: Object - The optional session object used to query the database.
+               If omitted the MySQL Shell's current session will be used.
+
+```
+ JS > logs.setupForSlowQueryLog()
+The consumers for 'events_statements_history' are not enabled,
+do you want to enabled them now ? (y/N) : y
+Everything required is enabled
+
+ JS > logs.setupForSlowQueryLog(false)
+Required instruments are now disabled !
+```
+
+### generateSlowQueryLog
+
+Generates a slow query log file from Performance_Schema tables.
+
+```
+logs.generateSlowQueryLog([truncate][, session])
+```
+* truncate: Bool - Truncate the Performance_Schema tables after retrieving
+                the data (default: False).
+* session: Object - The optional session object used to query the database.
+               If omitted the MySQL Shell's current session will be use
+
+```
+ JS > logs.generateSlowQueryLog()
+Where do you want to store the slow query log ? (slow_dell_202211062205.log): 
+Slow query log with 133 entries generated as slow_dell_202211062205.log
+```
+
+The output is like this:
+
+```
+# Time: 2022-11-06T15:44:50.009304Z
+# User@Host: n/a [] @ n/a []  Id: 55
+# Query_time: 0.000404  Lock_time: 0.000005  Rows_sent: 8  Rows_examined: 8  Row
+s_affected: 0
+# Bytes_sent: n/a  Tmp_tables: 0  Tmp_disk_tables: 0  Tmp_table_sizes: n/a
+# Full_scan: yes  Full_join: no  Tmp_table: no  Tmp_table_on_disk: no
+# Merge_passes: 0 Execution_engine: PRIMARY
+# No_index_used: yes  Cpu_time: 0   Max_memory: 1725778
+SET timestamp=1667745890;
+select * from t1;
+```
